@@ -20,7 +20,7 @@ Coordinate Frames
 We will define the following coordinate systems:
 
 The World Frame (W)
-The world frame is just that, the inertial frame that does not rotate or move.  We don't consider earths rotation dynamics here.
+The world frame is just that, the inertial frame that does not rotate or move.  We don't consider earths rotation dynamics here. It is refereed to as a NED frame (North East Down):
 x - North
 y - East
 z - Down  
@@ -35,6 +35,14 @@ z - Down into the sea (to create a right handed coordinate system)
 
 This choice is made such that at 0deg rotation of the boat, the Boat Frame aligns to the world frame.
 
+
+BRG: Bearing
+This is the boats "compass" direction or the angle of the boat frame with respect to the world frame.  (We don't consider magnetic variation or the like as we are not performing navigation, just boat performance.)
+
+BTV:  This is the boat's speed across the water.
+
+
+
 The "Truths"
 
 The "truths" are what you would feel if the boat was not moving.  For the dynamics folks it would be the wind in a frame oriented to the align to the boats bow, but as if the frame was not moving (does not include the boats velocity)
@@ -45,8 +53,6 @@ True Wind Angle (TWA) in sailing is defined as the angle between the direction o
 TWS: True Wind Speed
 True Wind Speed (TWS) is the actual speed of the wind relative to a fixed point on the earth's surface (ground or water), independent of any vessel or observer movement. It represents the wind's velocity if you were standing still.
 
-BRG: Bearing
-This is the boats "compass" direction or the angle of the boat frame with respect to the world frame.  (We don't consider magnetic variation or the like as we are not performing navigation, just boat performance.)
 
 
 This is apparent.
@@ -59,4 +65,26 @@ This is the angle of the wind as felt by the crew on the moving boat (in the boa
 AWS: Apparent Wind Speed
 This is the speed of the wind as felt by the crew on the moving boat (in the boat frame).
 
-So the apparent wind angle and wind speed would be the measurements taken by an anemometer on the boat (typically at the top of the mast).  With boat velocity taken by GPS or paddle wheel boat speed sensor, we can translate the apparent wind to a true wind.  If we have a compass heading, a GPS, or a flux gate (boaty name for a electronic compass), we can translate the wind to the world frame
+
+
+So the apparent wind angle and wind speed would be the measurements taken by an anemometer on the boat (typically at the top of the mast). It measured in the boat frame.
+
+With boat velocity taken by GPS or paddle wheel boat speed sensor, we can translate the apparent wind to a true wind.  
+
+If we have a compass heading, a GPS, or a flux gate (boaty name for a electronic compass), we can translate the true wind to get wind in the world frame. With it in the world frame, we then use it to criticize the local weather forecaster. 
+
+How do we say this mathematically:
+
+Insert vector math here.
+
+
+Points of Sail
+
+Sailboats all sail the same way, but with differing performance while doing so.
+
+Upwind sailing is a challenge in that you can only sail within about 45deg of the true wind angle.  This is typically when the boat is healed (rolled the most).  Sailing any closer to the wind (aka "higher") and performance radpidly decreases (aka "pinching").  The 45deg value varies by boat; the lower the number the better ("pointing") performance of the boat.  Nothing is more frustrating than watching a boat out point you when trying to race straight upwind.  When you are sailing close hauled, the boat speed and the true wind speed vectors are in opposition (45deg separated, but opposing direction) and therefore the apparent wind speed is high.  When apparent winds get too high for a sail/boat configuration, sailmakers make money.
+
+Reaching never happens.  Or at least it feels like it doesn't.  In "club racing", the courses are setup so that it doesn't happen.  Why?  Because it is easy.  The boat is fast and well balanced.  The exception here is if you are in rough seas.
+
+
+
