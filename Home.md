@@ -82,9 +82,18 @@ Points of Sail
 
 Sailboats all sail the same way, but with differing performance while doing so.
 
-Upwind sailing is a challenge in that you can only sail within about 45deg of the true wind angle.  This is typically when the boat is healed (rolled the most).  Sailing any closer to the wind (aka "higher") and performance radpidly decreases (aka "pinching").  The 45deg value varies by boat; the lower the number the better ("pointing") performance of the boat.  Nothing is more frustrating than watching a boat out point you when trying to race straight upwind.  When you are sailing close hauled, the boat speed and the true wind speed vectors are in opposition (45deg separated, but opposing direction) and therefore the apparent wind speed is high.  When apparent winds get too high for a sail/boat configuration, sailmakers make money.
+Upwind sailing is a challenge in that you can only sail within about 45deg of the true wind angle.  This is typically when the boat is healed (rolled the most).  Sailing any closer to the wind (aka "higher") and performance radpidly decreases (aka "pinching").  The 45deg value varies by boat; the lower the number the better ("pointing") performance of the boat.  Nothing is more frustrating than watching a boat out point you when trying to race straight upwind.  When you are sailing close hauled, the boat speed and the true wind speed vectors are in opposition (45deg separated, but opposing direction) and therefore the apparent wind speed is high.  When apparent winds get too high for a sail/boat configuration, sailmakers make money. Close hauled is also referred to as "beating" because you are beating into the waves.  
 
-Reaching never happens.  Or at least it feels like it doesn't.  In "club racing", the courses are setup so that it doesn't happen.  Why?  Because it is easy.  The boat is fast and well balanced.  The exception here is if you are in rough seas.
+Reaching never happens.  Or at least it feels like it doesn't.  In "club racing", the courses are setup so that it doesn't happen.  Why?  Because it is easy.  The boat is fast and well balanced.  The exception here is if you are in rough seas; the boat is fast but you are rolling (be happy you have sails, power boaters don't leave the dock).
+
+Downwind sailing is fun till it isn't.  The boat velocity and the wind velocity are getting nearly aligned.  This means the apparent wind is dropping.  And relative to the waves, you now have "fair winds and following seas".   Broad reaching is typically the fastest point of sail when going downwind.  As the boat is sailed "deeper" downwind towards a "run", the boats performance starts to drop along with it's stability/controlability (where things go not fun).
+
+
+
+
+Other topics:  
+Sails: Jib, Main, Spinniker, Asym, Code 0
+What goes wrong: Rounding up, Sailing by the lee, broaching
 
 
 
