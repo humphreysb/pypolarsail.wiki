@@ -82,7 +82,7 @@ Insert vector math here.
 
 Points of Sail
 
-![Points of Sail]()
+![Points of Sail](https://github.com/humphreysb/pypolarsail/blob/main/images/points-of-sail-large.jpg)
 
 Sailboats all sail the same way, but with differing performance while doing so.  You can sail directly into the wind; in fact if you try to and the boat stops, you can end up tempoarily stuck "in irons" (unable to maneuver).  So when you need to change the wind from one side of the boat to the other, bringing the bow "through the wind", you are tacking.  If you are sailing downwind, the wind behind you, and you need to switch the wind from one side to the other, you are gybing.  Both these manuevers is where the crew earns their grog.  Speed and smoothness in the execution of a tack or gybe determines the loss of boat speed that occurs due to the manuever.
 
