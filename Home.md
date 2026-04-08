@@ -13,7 +13,7 @@ How to Sail a Sailboat
 5. They are heavy drinkers
  - Dave Berry
 
-This may seem in jest, but it is true to it's word.  But maybe there is a reason that sailboaters do they also drink.  This section is written to inform the mathing crowd about the sailing.  There will be a section too on the mathing for the sailing crowd.
+This may seem in jest, but it is true to it's word. This section is written to inform the mathing crowd about the sailing.  There will be a section too on the mathing for the sailing crowd.
 
 Coordinate Frames
 
