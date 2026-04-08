@@ -82,6 +82,8 @@ Insert vector math here.
 
 Points of Sail
 
+![Points of Sail](https://github.com/humphreysb/pypolarsail/blob/main/images/points-of-sail-large.jpg)
+
 Sailboats all sail the same way, but with differing performance while doing so.  You can sail directly into the wind; in fact if you try to and the boat stops, you can end up tempoarily stuck "in irons" (unable to maneuver).  So when you need to change the wind from one side of the boat to the other, bringing the bow "through the wind", you are tacking.  If you are sailing downwind, the wind behind you, and you need to switch the wind from one side to the other, you are gybing.  Both these manuevers is where the crew earns their grog.  Speed and smoothness in the execution of a tack or gybe determines the loss of boat speed that occurs due to the manuever.
 
 Upwind sailing is a challenge in that you can only sail within about 45deg of the true wind angle.  This is typically when the boat is healed (rolled) the most.  Sailing any closer to the wind (aka "higher") and performance radpidly decreases (aka "pinching").  The 45deg value varies by boat; the lower the number the better ("pointing") performance of the boat.  Nothing is more frustrating than watching a boat out point you when trying to race straight upwind.  When you are sailing close hauled, the boat speed and the true wind speed vectors are in opposition (45deg separated, but opposing direction) and therefore the apparent wind speed is high.  When apparent winds get too high for a sail/boat configuration, sailmakers make money. Close hauled is also referred to as "beating" because you are beating into the waves.  
