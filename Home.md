@@ -13,7 +13,7 @@ How to Sail a Sailboat
 5. They are heavy drinkers
  - Dave Berry
 
-This may seem in jest, but it is true to it's word.  But maybe there is a reason that sailboaters do this and there are reasons they drink.
+This may seem in jest, but it is true to it's word.  But maybe there is a reason that sailboaters do they also drink.
 
 Coordinate Frames
 
@@ -47,4 +47,6 @@ True Wind Speed (TWS) is the actual speed of the wind relative to a fixed point 
 
 This is apparent.
 
-AWA: Apparent Wind Angle - This is the angle of the wind as felt by an observor on the moving boat. 
+This is the wind that the crew on the boat "feel" while it is moving.  So it is a function of both the boat speed and the wind speed (and direction realitive to the boat.
+
+AWA: Apparent Wind Angle - This is the angle of the wind as felt by an observer on the moving boat. 
